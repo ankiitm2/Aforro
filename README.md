@@ -1,16 +1,92 @@
-# React + Vite
+# Aforro Dashboard - React Implementation
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React-based sales dashboard built to replicate the provided Figma design and demonstrate UI implementation, API integration, and data handling.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Project Setup
 
-## React Compiler
+### Install dependencies
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+npm install
+```
 
-## Expanding the ESLint configuration
+### Run development server
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm run dev
+```
+
+### Build for production
+
+```bash
+npm run build
+```
+
+---
+
+## ✨ Features
+
+### UI Implementation
+
+* Dashboard layout based on the provided Figma design
+* Sidebar, navbar, KPI cards, charts, and data table
+* Responsive layout with consistent spacing and visual hierarchy
+* Reusable React functional components
+
+### Charts & Visualization
+
+* Line, bar, and area charts using Recharts
+* Sections include:
+
+  * Visitor Insights
+  * Total Revenue
+  * Customer Satisfaction
+  * Target vs Reality
+  * Volume vs Service Level
+
+### API Integration & Table
+
+* Data fetched from:
+  https://jsonplaceholder.typicode.com/users
+
+* Table features:
+
+  * Search by name or email
+  * Sorting by name (A–Z / Z–A)
+  * Filter by city
+  * Loading and error handling states
+
+---
+
+## 🧠 Technical Decisions
+
+* **React (Vite)**: Chosen for fast development and lightweight setup
+* **Tailwind CSS**: Used for rapid UI development and consistent design implementation
+* **Recharts**: Used for building customizable chart components
+* **State Management**: Managed using React hooks (`useState`, `useEffect`)
+* **Component Structure**: Modular and reusable components for scalability
+
+---
+
+## 📦 Tech Stack
+
+* React (Vite)
+* Tailwind CSS
+* Recharts
+* Axios / Fetch API
+
+---
+
+## 📌 Notes
+
+* The UI closely follows the provided Figma design, focusing on layout, spacing, and structure
+* Some visual elements (icons, charts, map) are approximations based on available libraries
+* No pagination was implemented as it was not required in the assignment
+
+---
+
+## 📎 Submission
+
+This project was built as part of the **React Assignment – Aforro**.
