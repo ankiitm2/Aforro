@@ -4,6 +4,12 @@ A React-based sales dashboard built to replicate the provided Figma design and d
 
 ---
 
+## 🚀 Live Demo
+
+🔗 https://aforro.vercel.app/
+
+---
+
 ## 🚀 Project Setup
 
 ### Install dependencies
@@ -33,12 +39,12 @@ npm run build
 * Dashboard layout based on the provided Figma design
 * Sidebar, navbar, KPI cards, charts, and data table
 * Responsive layout with consistent spacing and visual hierarchy
-* Reusable React functional components
+* Built using reusable React functional components
 
 ### Charts & Visualization
 
 * Line, bar, and area charts using Recharts
-* Sections include:
+* Includes:
 
   * Visitor Insights
   * Total Revenue
@@ -62,11 +68,11 @@ npm run build
 
 ## 🧠 Technical Decisions
 
-* **React (Vite)**: Chosen for fast development and lightweight setup
-* **Tailwind CSS**: Used for rapid UI development and consistent design implementation
-* **Recharts**: Used for building customizable chart components
+* **React (Vite)**: Fast development environment with minimal configuration
+* **Tailwind CSS**: Utility-first styling for consistent and scalable UI
+* **Recharts**: Flexible charting library for custom visualizations
 * **State Management**: Managed using React hooks (`useState`, `useEffect`)
-* **Component Structure**: Modular and reusable components for scalability
+* **Component Design**: Modular and reusable structure for maintainability
 
 ---
 
@@ -81,12 +87,12 @@ npm run build
 
 ## 📌 Notes
 
-* The UI closely follows the provided Figma design, focusing on layout, spacing, and structure
+* The UI closely follows the provided Figma design, focusing on layout and structure
 * Some visual elements (icons, charts, map) are approximations based on available libraries
-* No pagination was implemented as it was not required in the assignment
+* Pagination was not implemented as it was not required in the assignment
 
 ---
 
 ## 📎 Submission
 
-This project was built as part of the **React Assignment – Aforro**.
+Built as part of the **React Assignment – Aforro**.
